@@ -42,7 +42,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'sequel',           '~> 5.80'
   spec.add_dependency 'sinatra',          '~> 4.0'
   spec.add_dependency 'sinatra-contrib',  '~> 4.0'
-  spec.add_dependency 'sqlite3',          '~> 1.7'
+  spec.add_dependency 'sqlite3',          '>= 1.7', '< 3.0'
 
   # ── Development dependencies ─────────────────────────────────────────
   # rubocop:disable Gemspec/DevelopmentDependencies
