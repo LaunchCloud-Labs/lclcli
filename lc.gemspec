@@ -34,7 +34,7 @@ Gem::Specification.new do |spec|
 
   # ── Runtime dependencies ──────────────────────────────────────────────
   spec.add_dependency 'bcrypt',           '~> 3.1'
-  spec.add_dependency 'jwt',              '~> 2.9'
+  spec.add_dependency 'jwt',              '>= 2.9', '< 4.0'
   spec.add_dependency 'mail',             '~> 2.8'
   spec.add_dependency 'puma',             '>= 6.4'
   spec.add_dependency 'rack-protection',  '~> 4.0'
